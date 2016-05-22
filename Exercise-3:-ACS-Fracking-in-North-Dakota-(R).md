@@ -6,12 +6,11 @@ North Dakota has been being transformed by the fracking boom. North Dakota sits 
 
 In this exercise, you will create two maps which demonstrate North Dakota’s recent demographic changes. The first shows that between 2010 and 2013 North Dakota’s Per Capita Income grew at a rate of 15%, significantly above any other US state. The second one shows that North Dakota’s Median Age decreased by 2%, significantly below any other US state. The following steps describe how to create these maps in R.
 
+## Step 1
 `install.packages(c("choroplethr", "choroplethrMaps", "ggplot2"))`
 
-***
-
+## Step 2
 `library(choroplethr)`
 
-***
-
+## Step 3
 `library(choroplethrMaps)`
