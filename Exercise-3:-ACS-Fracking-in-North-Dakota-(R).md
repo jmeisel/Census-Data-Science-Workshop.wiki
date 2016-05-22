@@ -12,6 +12,5 @@ In this exercise, you will create two maps which demonstrate North Dakota’s re
 ### Step 2
 `library(choroplethr)`
 
-###
-Step 3
+###Step 3
 `library(choroplethrMaps)`
