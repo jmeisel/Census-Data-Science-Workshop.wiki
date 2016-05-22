@@ -8,7 +8,7 @@ In interest of time, the dataset has already been prepared that will allow you t
 
 ![Preparing the data](https://github.com/jmeisel/Census-Data-Science-Workshop/blob/master/Images/Preparing%20the%20data.png)
 
-### Step 1 - Log into CartoDB
+### Step 1 - Importing Data into CartoDB
 
 If you're new to CartoDB, **making an account is easy.** Just click [THIS LINK](http://goo.gl/forms/PfhLNxXidL) and follow the instructions. These accounts are a level-up from our standard free accounts because we <3 you!
 
@@ -40,3 +40,16 @@ Let's begin by clicking the **green New Map button**.
 ![button](http://i60.tinypic.com/242ty7k.png)
 
 Then choosing to **Connect Dataset**.
+
+### Step 2 - Customizing your Map
+
+### Step 3 - Publishing your Map
+
+Now we are ready to publish!  Click the **publish** button in the upper right of your screen:
+![Publish](https://cdn.rawgit.com/jmeisel/Census-Data-Science-Workshop/master/Images/CartoDB%20Publish%20Button.png)
+
+You should see the following options, and can publish to the web or embed on a website if you so choose.  
+
+![Publish Map](https://cdn.rawgit.com/jmeisel/Census-Data-Science-Workshop/master/Images/CartoDB%20Publish.png)
+
+### Exercise Complete
