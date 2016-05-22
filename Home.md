@@ -19,3 +19,10 @@ Daewoo Chong, Census Data Scientist (remote)
 Ari Lamstein, Author of “Using Census with R” Email Course
 Star Ying, Data Scientist at Commerce Data Service
 CartoDB team
+
+### Agenda:
+* Demo of Key Census Datasets and Tools
+* Demo of CitySDK 
+* Exercise #1
+* Exercise #2
+* Challenges
