@@ -39,9 +39,23 @@ Let's begin by clicking the **green New Map button**.
 
 ![button](http://i60.tinypic.com/242ty7k.png)
 
-Then choosing to **Connect Dataset**.
+Then choosing to **Connect Dataset**.  Then download the zip file **texas_county_geographies.zip** from the Data directory in the Code section of this repo.  (you don't want to unzip -- just keep the whole thing as a zip file)
 
 ### Step 2 - Customizing your Map
+
+Once imported, your data should appear as follows.  The orange shading indicated that the map is showing all the polygons for the counties in Texas.  In a moment, we will modify to select the specific columns of data we need.
+
+![CartoDB Import](https://cdn.rawgit.com/jmeisel/Census-Data-Science-Workshop/master/Images/CartoDB%20Publish%20Button.png)
+
+There are just a few changes we need to make to customize our map.
+
+a.  Go to Data view and change the column titles to something more legible, such as "Female Computer Science" and "Male Computer Science"
+b.  Back in the Map View, on the right hand tool bar, choose a blue choropleth option and select the Female Computer Science column as the primary column of interest.
+c.  Finally, also in the right hand tool bar, choose the infowindow settings and for "click" or "hover", select **both** Female Computer Science and Male Computer Science values.  This way, the choropleth map will focus on the Female statistics, with a pop up window where you can dive in and get additional data including the Male statistics.
+
+Your final map should look something like this:
+
+![Final Map](https://cdn.rawgit.com/jmeisel/Census-Data-Science-Workshop/master/Images/CartoDB%20Final.png)
 
 ### Step 3 - Publishing your Map
 
