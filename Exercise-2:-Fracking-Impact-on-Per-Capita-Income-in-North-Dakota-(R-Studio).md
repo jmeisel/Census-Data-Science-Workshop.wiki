@@ -87,3 +87,14 @@ Now we can create the map:
 `state_choropleth(demo_all)`
 
 ### Exercise Complete
+
+### Possible Next Steps
+
+choro = StateChoropleth$new(demo_all)
+choro$title = "State Per Capita Income\n2010-2013 Percent Change"
+min = min(demo_all$value)
+max = max(demo_all$value)
+choro$show_labels = FALSE
+choro$set_num_colors(1)
+income_map = choro$render()
+income_map
