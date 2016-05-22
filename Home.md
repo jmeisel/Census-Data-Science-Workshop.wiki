@@ -1,1 +1,19 @@
-# http://bit.ly/CensusWorkshop
+### Session homepage
+http://bit.ly/CensusWorkshop
+
+### Technical support chat room: 
+https://gitter.im/uscensusbureau/OSDC
+
+### Presenters:
+Jeff Meisel, Chief Marketing Officer and Developer Relations
+jeffrey.meisel@census.gov
+
+Alexandra Barker, NE Data Dissemination Specialist
+alexandra.s.barker@census.gov
+
+Daewoo Chong, Census Data Scientist (remote)
+
+### Special Thanks:
+Ari Lamstein, Author of “Using Census with R” Email Course
+Star Ying, Data Scientist at Commerce Data Service
+CartoDB team
