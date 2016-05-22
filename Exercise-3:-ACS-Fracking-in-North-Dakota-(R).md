@@ -77,3 +77,5 @@ Now we can create the map:
 
 #### 12.
 `state_choropleth(demo_all)`
+
+### Exercise Complete
