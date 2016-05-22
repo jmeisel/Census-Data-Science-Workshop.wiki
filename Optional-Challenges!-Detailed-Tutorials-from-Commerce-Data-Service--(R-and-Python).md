@@ -1,1 +1,1 @@
-Challenge 1
+The Commerce Data Service, a start-up housed within the US Dept of Commerce, has create numerous tutorials and advanced topics using R and Python.  The following have been selected as "Challenge" exercises that require a more in-depth series of steps and tools to complete.  Time permitting, feel free to tackle one!
