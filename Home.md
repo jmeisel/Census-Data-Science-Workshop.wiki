@@ -1,7 +1,7 @@
 ![Welcome](https://cdn.rawgit.com/jmeisel/Census-Data-Science-Workshop/master/Images/Census%20Data%20Workshop%20FG.png)
 
 ### Session homepage
-http://bit.ly/CensusWorkshop
+http://bit.ly/censusdatascience
 
 ### Technical support chat room: 
 https://gitter.im/uscensusbureau/OSDC
