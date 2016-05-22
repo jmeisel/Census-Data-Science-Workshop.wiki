@@ -1,4 +1,4 @@
-The Commerce Data Service, a start-up housed within the US Dept of Commerce, has create numerous tutorials on more advanced topics using R and Python.  The following have been selected as "Challenge" exercises that require a more in-depth series of steps and tools to complete.  Time permitting, feel free to tackle one!  If you get stuck, submit a Github issue to this repo and our data experts will reply with suggestions.  
+The Commerce Data Service, a start-up housed within the US Dept of Commerce, has create numerous tutorials on more advanced topics using R and Python.  The following have been selected as "Challenge" exercises that require a more in-depth series of steps and tools to complete.  Time permitting, feel free to tackle one!  If you get stuck, [https://github.com/jmeisel/Census-Data-Science-Workshop/issues](Submit Github issue) to this repo and our data experts will reply with suggestions.  
 
 # Challenge: Housing Market Example by Zillow
 [http://commercedataservice.github.io/tutorial_zillow_acs/](Housing Market Example by Zillow)
