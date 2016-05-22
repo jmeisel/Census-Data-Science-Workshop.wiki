@@ -21,3 +21,22 @@ We’ll use the choroplethr and choroplethrMaps packages to create these maps. T
 
 #### [3]
 `library(choroplethrMaps)`
+
+### Step 2: Get and Register a US Census API Key
+
+The data we’ll be mapping comes from the US Census Bureau’s American Community Survey (ACS). To access their API you need an API key, which you can get for free [http://api.census.gov/data/key_signup.html](here). Once you have a key, type the following from an R console:
+
+#### [4]
+`library(acs)`
+
+#### [5]
+`api.key.install("<your key>")`
+
+###Step 3: Get the Data
+
+The ACS began in 2005, but only data from 2010 thru 2013 is available via the API. We can get 2010 and 2013 data by typing the following.  (note:  it may take a minute to pull in all the data with these calls)
+
+#### [6]
+demo_2010 = get_state_demographics(2010)
+#### [7]
+demo_2013 = get_state_demographics(2013)
