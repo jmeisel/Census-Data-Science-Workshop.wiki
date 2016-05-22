@@ -24,7 +24,7 @@ Install R Studio
 https://www.rstudio.com/products/rstudio/download/
 
 #### 1.
-`install.packages(c("choroplethr", "choroplethrMaps")`
+`install.packages(c("choroplethr","choroplethrMaps"))`
 
 #### 2.
 `library(choroplethr)`
