@@ -35,6 +35,8 @@ By clicking the icon on the far right you can:
 
 ### Time to make our first map!
 
-Let's begin by clicking the **green New Map button**. Then choosing to **Make a map from scratch** in the popup.
+Let's begin by clicking the **green New Map button**. 
 
 ![button](http://i60.tinypic.com/242ty7k.png)
+
+Then choosing to **Connect Dataset**.
