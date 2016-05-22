@@ -1,4 +1,6 @@
-* This exercise was contributed by Ari Lamstein, author of free email course Learn to Map Census Data in R. Sign up for Ari's course here.
+The goal of this exercise is to get up and running in R Studio with Census-related packages.  
+
+* This exercise was contributed by Ari Lamstein, author of free email course Learn to Map Census Data in R. Sign up for Ari's course [here](http://www.arilamstein.com/free-course/).
 * The Census dataset used in this exercise is the American Community Survey. The R package to provide access to the American Community Survey is called "acs" from author Ezra Haber Glenn.
 Overview
 
@@ -44,6 +46,34 @@ To see the values that are available, look at the column names:
 #### 8.
 `colnames(demo_2013)`
 You should see the following result:
-[1] "region" "total_population" "percent_white" "percent_black"   
-[5] "percent_asian" "percent_hispanic" "per_capita_income"  
-[8] "median_rent"  "median_age"
+`[1] "region" "total_population" "percent_white" "percent_black"   `
+`[5] "percent_asian" "percent_hispanic" "per_capita_income"  `
+`[8] "median_rent"  "median_age"`
+
+Before calculating the percent change, merge the two data frames together by region. Note that “region” here is just a state name:
+#### 9.
+`demo_all = merge(demo_2010, demo_2013, by="region")`
+#### 10.
+`colnames(demo_all)`
+
+You should see the following result:
+` [1] "region"              "total_population.x" "percent_white.x"   `
+ `[4] "percent_black.x"     "percent_asian.x"    "percent_hispanic.x"`
+ `[7] "per_capita_income.x" "median_rent.x"      "median_age.x"      `
+`[10] "total_population.y"  "percent_white.y"    "percent_black.y"   `
+`[13] "percent_asian.y"     "percent_hispanic.y" "per_capita_income.y"`
+`[16] "median_rent.y"       "median_age.y" `
+
+The 2010 values now have .x appended to them, and the 2013 values have .y appended to them.
+
+### Map the Percentage Change for Per Capita Income
+
+We’ll use the function state_choropleth to create choropleth maps of the demographic changes. First we need to create a column called value which represents the percent change in Per Capita Income between the two years:
+
+#### 11.
+`demo_all$value = (demo_all$per_capita_income.y - demo_all$per_capita_income.x) / demo_all$per_capita_income.x * 100`
+
+Now we can create the map:
+
+#### 12.
+`state_choropleth(demo_all)`
