@@ -8,3 +8,33 @@ In interest of time, the dataset has already been prepared that will allow you t
 
 ![Preparing the data](https://github.com/jmeisel/Census-Data-Science-Workshop/blob/master/Images/Preparing%20the%20data.png)
 
+### Step 1 - Log into CartoDB
+
+If you're new to CartoDB, **making an account is easy.** Just click [THIS LINK](http://goo.gl/forms/PfhLNxXidL) and follow the instructions. These accounts are a level-up from our standard free accounts because we <3 you!
+
+#### Welcome to your CartoDB Dashboard!
+
+**The Dasboard** is like the command center for managing your datasets, maps, and account.
+
+![Dashboard](http://i62.tinypic.com/bgr9et.png)
+
+The blue bar on top allows you to:
+* Navigate between your maps and datasets
+  * Datasets are the backbone of your map visualization. It is important to note that by switching to the **datasets view**, you can work with the data stored on the CartoDB database directly.
+* Visit our [CartoDB gallery](https://cartodb.com/gallery/)
+* Learn new skills on our [documentation page](http://docs.cartodb.com/).
+
+
+By clicking the icon on the far right you can:
+* Manage your **account settings**
+* Visit your **public profile**
+* View your **API key**
+  * Which will be important for using our APIs and some external tools such as OGR.
+
+![image](http://i61.tinypic.com/16mnbt.png)
+
+### Time to make our first map!
+
+Let's begin by clicking the **green New Map button**. Then choosing to **Make a map from scratch** in the popup.
+
+![button](http://i60.tinypic.com/242ty7k.png)
