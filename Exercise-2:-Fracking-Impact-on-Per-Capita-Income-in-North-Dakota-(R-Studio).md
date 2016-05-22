@@ -16,6 +16,13 @@ Upon completion of this part of the exercise, you will create the following map:
 ### Install required packages
 We’ll use the choroplethr and choroplethrMaps packages to create these maps. To install and load them, type the following from an R console.
 
+#### Pre-requisites
+Install R if you don’t have it
+https://cran.r-project.org/
+
+Install R Studio
+https://www.rstudio.com/products/rstudio/download/
+
 #### 1.
 `install.packages(c("choroplethr", "choroplethrMaps")`
 
