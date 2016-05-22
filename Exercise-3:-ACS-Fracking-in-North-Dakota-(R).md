@@ -11,10 +11,13 @@ Upon completion of this part of the exercise, you will create the following map:
 ![Per Capita Income](https://cdn.rawgit.com/jmeisel/Census-Data-Science-Workshop/master/Images/Fracking%201.png)
 
 ### Step 1
+We’ll use the choroplethr and choroplethrMaps packages to create these maps. To install and load them, type the following from an R console.
+
+### [1]
 `install.packages(c("choroplethr", "choroplethrMaps")`
 
-### Step 2
+### [2]
 `library(choroplethr)`
 
-###Step 3
+### [3]
 `library(choroplethrMaps)`
